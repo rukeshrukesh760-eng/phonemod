@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "phonemod",
+  "version": "${version}",
+  "name": "Phone Mod",
+  "description": "A phone item. Call and text your friends.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/phonemod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.phonemod.PhoneMod"],
+    "client": ["com.phonemod.PhoneModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
